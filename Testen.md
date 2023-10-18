@@ -24,5 +24,7 @@ Links have a discernible name
 ## Handmatige Tests ## 
 
 **Keyboard navigatie**: Ik heb met de TAB knop en met de pijltjes van mijn toetsenbord geprobeerd om op de site te navigeren en het is me gelukt.
+
 **Screenreader check**: Met de screen reader was de website ook heel responsive en werkte het volledig goed.
+
 **Interactive elements & headings en landmarks**: Ik heb de screen reader aangelaten en ik heb de controls CTRL en ALT gebruikt om deze test te voldoen en het werkt.
