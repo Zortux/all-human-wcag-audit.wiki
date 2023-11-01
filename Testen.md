@@ -28,3 +28,20 @@ Links have a discernible name
 **Screenreader check**: Met de screen reader was de website ook heel responsive en werkte het volledig goed.
 
 **Interactive elements & headings en landmarks**: Ik heb de screen reader aangelaten en ik heb de controls CTRL en ALT gebruikt om deze test te voldoen en het werkt.
+
+
+## Kleur Contrast Test ## 
+
+Ik had met de color contrast analyser heb ik de kleur contrast test voltooid op de tesla website. Hier mee had ik een positieve uitslag.
+
+![image](https://github.com/Zortux/all-human-wcag-audit/assets/99758520/864a2d21-4baf-44ad-b009-d1247a04c11c)
+
+![image](https://github.com/Zortux/all-human-wcag-audit/assets/99758520/458d4075-cc6a-4b52-913d-26f2df6d0c97)
+
+De zwarte tekst op de lichtblauwe achtergrond is een mooie combinatie. Je kan hierdoor de zwarte letters ook beter lezen en het is ook accessible voor de meeste gebruikers. Dit is een goede contrast ratio.
+
+## Feedback Presentatie ##
+
+We hebben het met mijn groep van 6 besproken over de toegankelijkheid. De score van de lighthouse was 100 en als feedback had ik een mooie lighthouse test gedaan op [tesla.com](http://tesla.com/). De handmatige test was ook voldoende maar ik had meer moeten bijvoegen. De kleur en contrast zou ik ook nog gaan moeten toevoegen. Vervolgens heb ik de kleur contrast er bij toe gevoegd en heb ik laten zien dat de website van tesla een positieve uitslag heeft. 
+
+
