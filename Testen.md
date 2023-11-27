@@ -42,6 +42,6 @@ De zwarte tekst op de lichtblauwe achtergrond is een mooie combinatie. Je kan hi
 
 ## Feedback Presentatie ##
 
-We hebben het met mijn groep van 6 besproken over de toegankelijkheid. De score van de lighthouse was 100 en als feedback had ik een mooie lighthouse test gedaan op [tesla.com](http://tesla.com/). De handmatige test was ook voldoende maar ik had meer moeten bijvoegen. De kleur en contrast zou ik ook nog gaan moeten toevoegen. Vervolgens heb ik de kleur contrast er bij toe gevoegd en heb ik laten zien dat de website van tesla een positieve uitslag heeft. 
+We hebben het met mijn groep van 6 besproken over de toegankelijkheid. De score van de lighthouse was 100 en als feedback had ik een mooie lighthouse test gedaan op [tesla.com](http://tesla.com/). De handmatige test was ook voldoende maar ik had meer moeten bijvoegen. Vervolgens heb ik de kleur contrast er bij toe gevoegd en heb ik laten zien dat de website van tesla een positieve uitslag heeft. 
 
 
